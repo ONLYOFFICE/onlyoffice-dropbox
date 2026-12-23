@@ -30,10 +30,11 @@ ONLYOFFICE for Dropbox supports a wide range of office file formats:
 
 | Format type                                  | Description                                                             |
 | -------------------------------------------- | ----------------------------------------------------------------------- |
-| OOXML (DOCX, XLSX, PPTX)                     | Open directly for full editing in ONLYOFFICE.                           |
-| ODT, ODP, ODS, TXT, CSV, RTF, EPUB, FB2      | Viewable; editing may require conversion to OOXML to prevent data loss. |
-| DOC, XLS, PPT, DOT, ET, FODP, HTM, POT, etc. | View-only or editable after conversion to OOXML.                        |
-| PDF, DJVU, OXPS                              | View-only; editing is not supported.                                    |
+| OOXML (DOCX, XLSX, PPTX)                     | Open directly for full editing in ONLYOFFICE                            |
+| ODT, ODP, ODS, TXT, CSV, RTF, EPUB, FB2      | Viewable; editing may require conversion to OOXML to prevent data loss  |
+| DOC, XLS, PPT, DOT, ET, FODP, HTM, POT, etc. | View-only or editable after conversion to OOXML                         |
+| PDF                                          | Editable, opens in the ONLYOFFICE PDF Editor                            |
+| DJVU, OXPS, XPS                              | View-only                                                               |
 
 > ⚠️ **Recommendation:** Convert non-OOXML files before editing to ensure full compatibility and maintain formatting fidelity.
 
